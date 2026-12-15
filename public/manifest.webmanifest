@@ -1,0 +1,16 @@
+{
+  "name": "MineFighter",
+  "short_name": "MineFighter",
+  "description": "2–3 人实时对战扫雷，多种模式",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#1e4642",
+  "theme_color": "#1e4642",
+  "categories": ["games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

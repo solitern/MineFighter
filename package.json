@@ -1,0 +1,41 @@
+{
+  "name": "minefighter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Real-time competitive Minesweeper for 2–3 players: same screen, vs. bots, or online.",
+  "license": "MIT",
+  "homepage": "https://mine.dsnode.online",
+  "repository": { "type": "git", "url": "git+https://github.com/solitern/MineFighter.git" },
+  "bugs": "https://github.com/solitern/MineFighter/issues",
+  "engines": { "node": ">=22.12" },
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && tsc --noEmit -p tsconfig.worker.json && vite build",
+    "server": "tsx server/index.ts",
+    "dev:server": "tsx watch server/index.ts",
+    "start": "npm run build && npm run server",
+    "test": "vitest run --testTimeout=30000",
+    "sim": "tsx scripts/sim.ts",
+    "fonts": "tsx scripts/fonts.ts",
+    "icons": "tsx scripts/icons.ts",
+    "e2e": "tsx scripts/e2e.ts",
+    "dev:worker": "npm run build && wrangler dev --port 8788"
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261211.1",
+    "@fontsource/fusion-pixel-12px-proportional-sc": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "playwright": "^1.66.0",
+    "subset-font": "^2.10.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.172.1"
+  }
+}

@@ -1,0 +1,16 @@
+name: Idea / 建议
+description: A new mode, rule change or feature. / 新模式、规则调整或新功能。
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea / 想法
+      description: What should change, and what would it make better to play? / 想改什么，会让哪里更好玩？
+    validations:
+      required: true
+  - type: textarea
+    id: fairness
+    attributes:
+      label: Fairness and pacing / 公平与节奏
+      description: For rule changes - how does it stay fair between players, and how does a game still end? / 如果是规则调整：怎样保证对各位玩家公平，对局又怎样保证会结束？
